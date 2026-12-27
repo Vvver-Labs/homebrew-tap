@@ -5,14 +5,14 @@ Official Homebrew tap for CLIs and macOS tools from [Vvver Labs](https://vvver.c
 ## Usage
 
 ```bash
-brew tap wu-hongjun/tap
-brew install wu-hongjun/tap/<formula>
+brew tap vvver-labs/tap
+brew install vvver-labs/tap/<formula>
 ```
 
 For macOS apps/casks:
 
 ```bash
-brew install --cask wu-hongjun/tap/<cask>
+brew install --cask vvver-labs/tap/<cask>
 ```
 
 ## Layout
